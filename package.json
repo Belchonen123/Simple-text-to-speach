@@ -1,0 +1,6 @@
+{
+  "name": "free-microsoft-tts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static browser TTS (Web Speech API) demo"
+}
